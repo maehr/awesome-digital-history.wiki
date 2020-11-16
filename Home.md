@@ -6,7 +6,6 @@ or everything that did not make it into the list...
 - [Data and Statistics](#data-and-statistics)
 - [Encyclopaedias](#encyclopaedias)
 - [Tools](#tools)
-  - [Learning](#learning)
   - [Visualization](#visualization)
   - [Bibliography and Sources Management](#bibliography-and-sources-management)
   - [Data Collection](#data-collection)
@@ -30,22 +29,6 @@ or everything that did not make it into the list...
 - [The Programming Historian](https://programminghistorian.org/) - Novice-friendly, peer-reviewed tutorials that help humanists learn a wide range of digital tools, techniques, and workflows to facilitate research and teaching.
 
 ## Tools
-
-### Learning
-
-- [AdFontes](https://www.adfontes.uzh.ch/) - An Introduction to Working with Sources in the Archive.
-- [Clio Guide](https://guides.clio-online.de/) - A handbook on digital resources for the historical sciences.
-- [Digital History Guide](http://chnm.gmu.edu/digitalhistory/) - Introduction to the web for historians—teachers and students, archivists and museum curators, professors as well as amateur enthusiasts—who wish to produce online historical work, or to build upon and improve the projects they have already started in this important new medium.
-- [Digital Humanities Literacy Guidebook](https://cmu-lib.github.io/dhlg/topics/) - Overview on the field of Digital History and Digital Humanities.
-- [forText](https://fortext.net/routinen/lerneinheiten) - Learn to explore literature digitally (in German).
-- [Framework for Information Literacy for Higher Education](http://www.ala.org/acrl/standards/ilframework) - How to teach digital literacy.
-- [HIST3814o](http://workbook.craftingdigitalhistory.ca/) - Methods and Readings in Digital History by Shawn Graham at  Carleton University.
-- [HIST 7370](https://cblevins.github.io/f19-dig-hist/) - Methods and Readings in Digital History by Cameron Blevins at Northeastern University.
-- [Local Linkages](https://locallinkages.org/) - How to frame questions about the past, identify sources to answer those questions, place them in context, and present that historical interpretation online in a digital form.
-- [Missing Semester](https://missing.csail.mit.edu/) - Useful tools that are not taught in class.
-- [Parthenos](https://training.parthenos-project.eu/) - Training modules and resources in digital humanities and research infrastructures from PARTHENOS.
-- [The CTP Book](https://comp-think.github.io/) - A book for teaching Computational Thinking and Programming skills to people with a background in the Humanities.
-- [UCI Digital History](https://guides.lib.uci.edu/history/history_dh) - Overview on the field of Digital History and Digital Humanities.
 
 ### Visualization
 
