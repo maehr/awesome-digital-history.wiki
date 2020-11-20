@@ -33,9 +33,7 @@ or everything that did not make it into the list...
 - [DH Centers](#dh-centers)
 - [Twitter](#twitter)
 
-
 ## Archives and primary sources
-
 
 ### Europe
 
