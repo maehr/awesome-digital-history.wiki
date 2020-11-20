@@ -2,6 +2,16 @@ or everything that did not make it into the list...
 
 ## Contents
 
+- [Archives and primary sources](#archives-and-primary-sources)
+  - [Europe](#europe)
+  - [France](#france)
+  - [Germany](#germany)
+  - [Global](#global)
+  - [Great Britain](#great-britain)
+  - [Netherlands](#netherlands)
+  - [North America](#north-america)
+  - [Switzerland](#switzerland)
+- [Learning](#learning)
 - [Journals](#journals)
 - [Data and Statistics](#data-and-statistics)
 - [Encyclopaedias](#encyclopaedias)
@@ -22,6 +32,30 @@ or everything that did not make it into the list...
 - [Platforms](#platforms)
 - [DH Centers](#dh-centers)
 - [Twitter](#twitter)
+
+## Archives and primary sources
+
+### Europe
+
+### France
+
+### Germany
+
+### Global
+
+### Great Britain
+
+### Netherlands
+
+- [Rijksstudio](https://www.rijksmuseum.nl/en/rijksstudio/) - Browse 667,894 works of art of the Rijksmuseum.
+
+### North America
+
+### Switzerland
+
+## Learning
+
+- [Missing Semester](https://missing.csail.mit.edu/) - Useful tools that are not taught in class.
 
 ## Journals
 
