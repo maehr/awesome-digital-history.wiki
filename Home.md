@@ -53,6 +53,8 @@ or everything that did not make it into the list...
 
 ### Switzerland
 
+- [Public GIS applications](https://www.geo.admin.ch/en/thematic-geoportals-federal-offices/public-available-gis-applications.html)
+
 ## Learning
 
 - [Digital Humanities Literacy Guidebook](https://cmu-lib.github.io/dhlg/topics/) - Overview on the field of Digital History and Digital Humanities.
