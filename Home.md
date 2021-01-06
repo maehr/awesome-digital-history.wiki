@@ -150,6 +150,7 @@ or everything that did not make it into the list...
 ### Multilingual Casts
 
 - [Cliocast](https://www.infoclio.ch/de/cliocast) - Podcast series of discussions with historians about their new books.
+- [Digital History Berlin](https://www.youtube.com/channel/UCp2E__culOIiZTok5WRh7lQ) - Open research colloquium on Digital History at HU Berlin.
 - [Podcast des Historischen Instituts der Universität Bern](https://www.hist.unibe.ch/ueber_uns/podcast/index_ger.html) - Current topics in historical science.
 
 ## Platforms
