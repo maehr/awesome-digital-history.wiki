@@ -43,8 +43,6 @@ or everything that did not make it into the list...
 
 ### Global
 
-- [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection)
-
 ### Great Britain
 
 ### Netherlands
@@ -52,6 +50,8 @@ or everything that did not make it into the list...
 - [Rijksstudio](https://www.rijksmuseum.nl/en/rijksstudio/) - Browse 667,894 works of art of the Rijksmuseum.
 
 ### North America
+
+- [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection)
 
 ### Switzerland
 
