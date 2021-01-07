@@ -43,6 +43,8 @@ or everything that did not make it into the list...
 
 ### Global
 
+- [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection)
+
 ### Great Britain
 
 ### Netherlands
