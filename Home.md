@@ -56,6 +56,7 @@ or everything that did not make it into the list...
 ### Switzerland
 
 - [Public GIS applications](https://www.geo.admin.ch/en/thematic-geoportals-federal-offices/public-available-gis-applications.html)
+- [SWISTOVAL](http://www.swistoval.ch/) - The Swiss Historical Monetary Value Converter.
 
 ## Learning
 
