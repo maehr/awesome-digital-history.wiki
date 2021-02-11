@@ -45,6 +45,8 @@ or everything that did not make it into the list...
 
 ### Great Britain
 
+- [Victoria and Albert Museum](https://www.vam.ac.uk/collections?type=featured) - Search more than 1.2 million objects of art, design and performance.
+
 ### Netherlands
 
 - [Rijksstudio](https://www.rijksmuseum.nl/en/rijksstudio/) - Browse 667,894 works of art of the Rijksmuseum.
