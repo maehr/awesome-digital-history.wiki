@@ -53,6 +53,7 @@ or everything that did not make it into the list...
 
 ### North America
 
+- [Open Data at the National Gallery](https://www.nga.gov/open-access-images/open-data.html)
 - [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection)
 
 ### Switzerland
