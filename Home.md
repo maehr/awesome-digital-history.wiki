@@ -151,6 +151,7 @@ or everything that did not make it into the list...
 
 ### German Casts
 
+- [etü cetera](https://www.etue.ch/etue-cetera-is-born/) - History of Switzerland.
 - [Zeitblende](https://www.srf.ch/sendungen/zeitblende) - Contemporary witnesses, experts and those affected describe their memories of historical events.
 
 ### Multilingual Casts
