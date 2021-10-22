@@ -171,6 +171,7 @@ or everything that did not make it into the list...
 ## DH Centers
 
 - [Austrian Centre for Digital Humanities](https://www.oeaw.ac.at/acdh/)
+- [DHCH](https://dh-ch.ch/)
 - [DHCenter UNIL-EPFL](https://dhcenter-unil-epfl.com/)
 - [Digital Humanities Bern](https://www.dh.unibe.ch/)
 - [Digital Humanities Lab - Universität Basel](https://dhlab.philhist.unibas.ch/en/)
