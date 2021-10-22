@@ -172,6 +172,7 @@ or everything that did not make it into the list...
 
 - [Austrian Centre for Digital Humanities](https://www.oeaw.ac.at/acdh/)
 - [DHCenter UNIL-EPFL](https://dhcenter-unil-epfl.com/)
+- [Digital Humanities Bern](https://www.dh.unibe.ch/)
 - [Digital Humanities Lab - Universität Basel](https://dhlab.philhist.unibas.ch/en/)
 - [Humanités numériques Unversity of Geneva](https://www.unige.ch/lettres/humanites-numeriques/fr/accueil/)
 - [Humanities + Design a Research Lab at Stanford University](http://hdlab.stanford.edu/)
