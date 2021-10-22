@@ -171,9 +171,13 @@ or everything that did not make it into the list...
 ## DH Centers
 
 - [Austrian Centre for Digital Humanities](https://www.oeaw.ac.at/acdh/)
+- [DHCenter UNIL-EPFL](https://dhcenter-unil-epfl.com/)
+- [Digital Humanities Lab - Universität Basel](https://dhlab.philhist.unibas.ch/en/)
+- [Humanités numériques Unversity of Geneva](https://www.unige.ch/lettres/humanites-numeriques/fr/accueil/)
 - [Humanities + Design a Research Lab at Stanford University](http://hdlab.stanford.edu/)
-- [Roy Rosenzweig Center for History and New Media](https://rrchnm.org/) - Creators of Zotero and other amazing open-source software tools for historians.
+- [Laboratoire de cultures et humanités digitales de l'Université de Lausanne](https://www.unil.ch/ladhul/fr/home.html)
 - [Luxembourg Centre for Contemporary and Digital History](https://www.c2dh.uni.lu/) - Research on new digital methods and tools for historical research and teaching.
+- [Roy Rosenzweig Center for History and New Media](https://rrchnm.org/) - Creators of Zotero and other amazing open-source software tools for historians.
 
 ## Twitter
 
