@@ -1,4 +1,4 @@
-[The majority of entries were merged](https://github.com/dh-tech/awesome-dhtools/pull/12) into [Awesome DHTools](https://github.com/dh-tech/awesome-dhtools) 🥳
+[The majority of entries were merged](https://github.com/dh-tech/awesome-dhtools/pull/12) into [Awesome Digital Humanities](https://github.com/dh-tech/awesome-digital-humanities) 🥳
 
 ## Podcasts
 
